@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invitation Card 🚩</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: linear-gradient(135deg, #ff9933, #ffcc80);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      overflow: hidden;
+      max-width: 90%;
+      text-align: center;
+      padding: 15px;
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    h1 {
+      color: #d35400;
+      margin-top: 15px;
+    }
+    p {
+      font-size: 18px;
+      color: #444;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #ff6600;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="cardpic.jpg" alt="Invitation Image" />
+    <h1>आपका हार्दिक स्वागत है!</h1>
+    <p>हमारे इस विशेष आयोजन में शामिल होकर हमें गौरवान्वित करें।</p>
+    <button onclick="shareCard()">💌 भेजें</button>
+  </div>
+    <!-- 🔸 Adsterra Ad Start -->
+    <div class="ad-container">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : 'a95c28d1b7fea09e5778bbb1e578980b',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/a95c28d1b7fea09e5778bbb1e578980b/invoke.js"></script>
+    </div>
+    <!-- 🔸 Adsterra Ad End -->
+  <script>
+    function shareCard() {
+      if (navigator.share) {
+        navigator.share({
+          title: 'Invitation Card',
+          text: 'यह आमंत्रण कार्ड आपके लिए है! ❤️',
+          url: window.location.href
+        }).then(() => {
+          alert('भेज दिया गया ✅');
+        }).catch((error) => {
+          alert('Error: ' + error);
+        });
+      } else {
+        alert('Sharing supported नहीं है इस डिवाइस पर।');
+      }
+    }
+  </script>
+</body>
+</html>
